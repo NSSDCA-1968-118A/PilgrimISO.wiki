@@ -1,6 +1,6 @@
 ## General description of functionality:
 * Core, account, and Blog classes defined.
-* Login and Register frontend created. 
+* Login and Register features.
 * Sign-up and Login Tests implemented.
 
 ## Testing
