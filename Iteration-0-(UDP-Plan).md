@@ -6,6 +6,12 @@ The UDP plan is a reference for all involved parties, providing essential inform
 
 The application consists of two main components, namely the frontend and the backend. The frontend is the user-facing part of the system, primarily responsible for the User Interface (UI). On the other hand, the backend contains the business logic of the application. When a user performs an action on the frontend, it is transmitted to the backend, where specific business rules determine how to update the system's state. After processing the action, the frontend is updated based on the response received from the backend.
 
+
+## Design
+
+When interacting with the database, it is crucial to handle user input carefully to prevent SQL injections. Although JDBC provides mechanisms for sanitizing inputs, they can be cumbersome to use.
+
+
 ## The development team
 The development team consists of one contributor:
 * Furkan Kalaycioglu
@@ -28,7 +34,7 @@ By specifying individual functionalities, we can effectively assess their signif
 * FR.10 - Offer Management system.
 
 
-
+The application needs to have the capability to add, delete, update, and retrieve important information about a business. To accomplish this, the data should be stored in a database following the relational model. I have chosen PostgreSQL as preferred database due to its open-source nature and permissive software license, which aligns with the program's licensing requirements. PostgreSQL will handle the persistence of information required by the application.
 
 
 ## Definition of Use Cases and Iterations
@@ -84,8 +90,6 @@ Iteration 0 : 1.000€
 Iteration 4 : 1.000€
 
 The total cost of the project amounts to 5.870€.
-
-
 
 
 
