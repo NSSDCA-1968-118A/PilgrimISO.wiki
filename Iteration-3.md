@@ -8,7 +8,7 @@ The third iteration of our project has introduced several new features:
 * Travel Route Optimization: Our system now offers advanced algorithms to optimize travel routes, enabling users to plan their journeys more efficiently and save time.
 * Offer Manager: A comprehensive offer management feature has been implemented, allowing users to easily track, modify, and update their offers as needed.
 
-## Testing
+## Testing
 
 * Application Functionality Test: We have rigorously tested all the features and functionalities of our application to ensure they are working as intended. This includes testing user interactions, form submissions, data processing, and error handling.
 
